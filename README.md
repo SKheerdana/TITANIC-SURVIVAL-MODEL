@@ -19,6 +19,7 @@ The model was evaluated using accuracy, classification report, and confusion mat
 
 Tools Used:
 Python, Pandas, Matplotlib, scikit-learn.
+
 Results:
 
 The trained Logistic Regression model achieved good predictive performance on the test set.
